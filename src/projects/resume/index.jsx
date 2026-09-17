@@ -13,6 +13,7 @@ import work2 from "./img/work2.JPG";
 import work4 from "./img/work4.JPG";
 import work5 from "./img/work5.JPG";
 import work6 from "./img/work6.JPG";
+import work7 from "./img/work7.JPG";
 import "./mainStyles.scss";
 import Projects from "./components/projects";
 import HomePage from "./components/home-page";
@@ -47,6 +48,13 @@ const Main = () => {
   ];
 
   const projects = [
+        {
+      title: "mahkamyar.com",
+      img: work7,
+      space: "external",
+      path: "https://mahkamyar.com/",
+      desc: `Mukhamyar is an intelligent electronic system that was created to provide judicial services in an offline manner.`,
+    },
     {
       title: "www.teamyab.com",
       img: work6,

@@ -3,7 +3,7 @@ import { useEffect } from "react";
 import { memo } from "react";
 import { BsGithub } from "react-icons/bs";
 import { AiFillLinkedin, AiFillFilePdf } from "react-icons/ai";
-import resume from "../../Bahram-Basdak-Resume-14031205.pdf";
+import resume from "../../Bahram-Basdak-CV.pdf";
 
 import classes from "./styles.module.scss";
 import homePage from "../../img/homePage.jpg";
@@ -144,8 +144,9 @@ const HomePage = ({ showInTop }) => {
       <section className={classes.left_section}>
         <div className={classes.welcome_text}>Greetings!</div>
         <p className={classes.aboutMe}>
-        I'm Bahram Basdak, a Front-End Developer with 3+ years of experience building modern, high-performance web applications using React, Next.js, JavaScript, HTML, and CSS. I specialize in crafting responsive, user-friendly interfaces with clean, maintainable code. Passionate about problem-solving and collaboration, I work closely with teams to deliver intuitive and scalable front-end solutions while continuously improving my skills to stay ahead in web development.
-        </p>
+Frontend Engineer with 4+ years of experience building production web apps with React.js, Next.js, TypeScript, and Tailwind CSS.
+
+I turn Figma designs and product requirements into responsive, reusable interfaces — handling everything from API integration, auth flows, and state management to testing and performance optimization. Comfortable owning the full frontend lifecycle, from architecture to production maintenance, and collaborating closely with Product, Design, and Backend teams to ship polished, reliable products.        </p>
         <div className={classes.typer}>{autoTyperText}</div>
 
         <div className={classes.main_header_link}>
