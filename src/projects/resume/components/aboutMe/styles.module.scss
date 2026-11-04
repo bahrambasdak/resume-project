@@ -1,98 +1,81 @@
-/********************ABOUT ME*************************************/
-
-$aboutMe-title-color: rgb(31, 30, 30);
-$aboutMe-title-color2: rgb(202, 15, 235);
-$aboutMe-Bgbuttom-color: rgb(202, 15, 235);
-$aboutMe-buttom-text-color: rgb(248, 248, 248);
-
 .about_me {
-  display: flex;
-  margin: auto;
-  justify-content: center;
-  align-items: center;
-
-  width: 100%;
-
-  padding-top: 30px;
+  background: #fff;
 }
 
-.about_me .left {
+.about_content {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  column-gap: clamp(2.5rem, 8vw, 7rem);
+  row-gap: 2rem;
+  max-width: var(--content-width);
+  margin: 0 auto;
+}
+
+.about_intro {
+  max-width: 440px;
+}
+
+.about_details {
+  align-self: end;
+}
+
+.about_details p {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 1rem;
+  line-height: 1.85;
+}
+
+.about_details p + p {
+  margin-top: 1rem;
+}
+
+.highlights {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0 0;
+  padding: 1.5rem 0 0;
+  border-top: 1px solid var(--color-line);
+  list-style: none;
+}
+
+.highlights li {
   display: flex;
   flex-direction: column;
-  width: 90%;
-  height: 100%;
-  align-items: center;
-  justify-content: space-between;
+  gap: 0.35rem;
 }
 
-.about_me .left h1 {
-  color: $aboutMe-title-color;
-  padding: 0;
-  font-size: 3rem;
-  font-weight: bolder;
-  text-shadow: 2px 2px 2px rgb(151, 151, 172);
-}
-.about_me .left h1 span {
-  color: $aboutMe-title-color2;
-  border-bottom: 1px solid $aboutMe-title-color2;
-}
-.about_me .left h3 {
-  align-self: flex-start;
-  padding: 20px;
-}
-.about_me .left .text {
-  padding-bottom: 20px;
-  border-bottom: 1px solid #999;
-  line-height: 2.5rem;
+.highlights strong {
+  font-size: 1.4rem;
+  font-weight: 650;
+  letter-spacing: -0.04em;
 }
 
-.about_me .left .description {
-  display: flex;
-  justify-content: space-between;
-  width: 90%;
-  flex-wrap: wrap;
-  padding: 20px 0 20px 0;
+.highlights span {
+  color: var(--color-muted);
+  font-size: 0.85rem;
+  line-height: 1.5;
 }
-.about_me .left .description > div {
-  div {
-    padding-bottom: 20px;
+
+@media (max-width: 700px) {
+  .about_content {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .highlights {
+    gap: 1.25rem 0.75rem;
+  }
+
+  .highlights strong {
+    font-size: 1.15rem;
   }
 }
 
-.about_me .left button {
-  align-self: flex-start;
-  position: relative;
-  font-weight: bold;
-  margin-bottom: 20px;
-  font-size: 1.2rem;
-  width: 200px;
-  height: 50px;
-  border: none;
-  border-radius: 30px;
-  cursor: pointer;
-  transition: all 0.3s ease-in-out;
-  background-color: $aboutMe-Bgbuttom-color;
-  color: $aboutMe-buttom-text-color;
-  z-index: 2;
-}
-.about_me .left button:hover {
-  color: #282c34;
-}
-
-.about_me .left button::before {
-  transition: all 0.3s ease-out;
-  border-radius: 30px;
-  content: "";
-  width: 0px;
-  height: 50px;
-  background-color: $aboutMe-buttom-text-color;
-  position: absolute;
-  left: 100px;
-  top: 0px;
-  z-index: -1;
-}
-.about_me .left button:hover::before {
-  width: 200px;
-  left: 0px;
-  top: 0px;
+@media (max-width: 480px) {
+  .highlights {
+    grid-template-columns: 1fr;
+  }
 }

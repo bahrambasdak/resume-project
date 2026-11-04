@@ -1,58 +1,44 @@
-import { memo, useEffect } from "react";
-import resume from "../../bahram-basdak-resume 1402.pdf";
 import classes from "./styles.module.scss";
 
-const AboutMe = () => {
-  return (
-    <div className={`${classes.about_me} page`} id="aboutMe">
-      <div className={classes.left}>
-        <h1>
-          <span>About</span> me
-        </h1>
-        <h3> Front-end | React Developer </h3>
-        <div className={classes.text}>
-          <p>
-            Creative and self-starting Front-End Developer with 3+ years of
-            experience in designing, developing, and maintaining front-end web
-            applications using . Highly skilled in JavaScript, React and Redux .
-            I am Interested in learning modern technologies and solving upcoming
-            challenges. With the spirit of team work and also high ability to
-            solve problems, I can be effective in advancing the team's goals
-          </p>
-        </div>
-        <div className={classes.description}>
-          <div>
-            <div>
-              <b>Name</b> : Bahram Basdak
-            </div>
-            <div>
-              <b>Email</b> : bahrambasdak@gmail.com
-            </div>
-            <div>
-              <b>Age</b> : 33
-            </div>
-          </div>
-          <div>
-            <div>
-              <b>Location</b> : Tehran
-            </div>
-            <div>
-              <b>GitHub: </b>
-              <a href="https://github.com/bahrambasdak">
-                github.com/bahrambasdak
-              </a>
-            </div>
-            <div>
-              <b> Phone number : </b> 09351905281
-            </div>
-          </div>
-        </div>
-        <a href={resume} download>
-          <button>Get resume </button>
-        </a>
-      </div>
-    </div>
-  );
-};
+const highlights = [
+  { value: "4+", label: "years building for the web" },
+  { value: "React", label: "and Next.js applications" },
+  { value: "End to end", label: "from design through delivery" },
+];
 
-export default memo(AboutMe);
+const AboutMe = () => (
+  <section className={`${classes.about_me} page`} id="aboutMe" aria-labelledby="about-title">
+    <div className={classes.about_content}>
+      <div className={classes.about_intro}>
+        <p className="section_eyebrow">A little about me</p>
+        <h2 className="section_title" id="about-title">
+          I care about how it works—and how it feels.
+        </h2>
+      </div>
+      <div className={classes.about_details}>
+        <p>
+          I&apos;m a frontend engineer with 4+ years of experience building
+          production web apps with React, Next.js, TypeScript, and Tailwind CSS.
+          I turn product requirements into responsive, reusable interfaces, and
+          partner with Product, Design, and Backend teams to ship reliable
+          experiences.
+        </p>
+        <p>
+          My work spans the full frontend lifecycle: shaping architecture,
+          integrating APIs and authentication, managing application state, and
+          improving quality through testing and performance work.
+        </p>
+      </div>
+      <ul className={classes.highlights} aria-label="Experience highlights">
+        {highlights.map(({ value, label }) => (
+          <li key={label}>
+            <strong>{value}</strong>
+            <span>{label}</span>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+);
+
+export default AboutMe;

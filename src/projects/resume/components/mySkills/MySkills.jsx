@@ -1,48 +1,30 @@
-import { MySkillLogo } from "../../img/mySkill";
 import classes from "./styles.module.scss";
-import "../..//mainStyles.scss";
 
-const MySkills = ({ skills }) => {
-  return (
-    <div className={`${classes.my_skills} page`} id="skills">
-      <div className={classes.my_skills_section}>
-        <h2 className={classes.title}>
-          My <span>Skills</span>
+const MySkills = ({ skills }) => (
+  <section className={`${classes.my_skills} page`} id="skills" aria-labelledby="skills-title">
+    <div className={classes.my_skills_section}>
+      <div className={classes.section_heading}>
+        <p className="section_eyebrow">Tools of the trade</p>
+        <h2 className="section_title" id="skills-title">
+          The stack I work with.
         </h2>
-        <div
-          className={classes.content}
-          style={{
-            display: "flex",
-            flexWrap: "wrap",
-            width: "100%",
-            justifyContent: "space-between",
-          }}
-        >
-          <div
-            className={classes.mySkill_logo}
-            style={{ width: "400px", maxWidth: "80%" }}
-          >
-            <MySkillLogo />
-          </div>
-          <div
-            className={classes.skills}
-            style={{ width: "400px", maxWidth: "90%" }}
-          >
-            {skills.map((skill, key) => {
-              return (
-                <div className={classes.skill} key={key}>
-                  <div className={classes.logo} style={{ color: skill.color }}>
-                    {skill.logo}
-                  </div>
-                  <p className={classes.name}>{skill.name}</p>
-                </div>
-              );
-            })}
-          </div>
-        </div>
+        <p className="section_intro">
+          Practical tools for building maintainable, accessible, and responsive
+          user experiences.
+        </p>
       </div>
+      <ul className={classes.skills}>
+        {skills.map((skill) => (
+          <li className={classes.skill} key={skill.name}>
+            <span className={classes.logo} style={{ color: skill.color }} aria-hidden="true">
+              {skill.logo}
+            </span>
+            <span className={classes.name}>{skill.name}</span>
+          </li>
+        ))}
+      </ul>
     </div>
-  );
-};
+  </section>
+);
 
 export default MySkills;

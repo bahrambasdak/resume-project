@@ -1,54 +1,50 @@
+import teamYabLogo from "./icon/teamYabLogo.svg";
 import webDevLogo from "./icon/web-dev.png";
-import teamYabLogo from "./icon/about us.jpg";
-
 import classes from "./styles.module.scss";
-import { Marginer } from "../global/Marginer";
 
 const experiences = [
   {
-    logo: (
-      <img src={teamYabLogo} style={{ width: "100%" }} alt="Team Yab"></img>
-    ),
-    company: "Team Yab",
-    role: "Front-end Developer",
-    period: "October 2022 - until now",
-    desc: "I work in the front end team of the company",
+    company: "TeamYab",
+    logo: teamYabLogo,
+    role: "Frontend Developer",
+    period: "October 2022 – Present",
+    description:
+      "Collaborating with the frontend team to build and maintain the company’s web products.",
   },
   {
-    logo: (
-      <img src={webDevLogo} style={{ width: "100%" }} alt="Web Developer"></img>
-    ),
     company: "Freelance",
+    logo: webDevLogo,
     role: "Web Developer",
-    period: "November 2021 - October 2022",
-    desc: "Taking on different projects in web development to learn as much as possible.",
+    period: "November 2021 – October 2022",
+    description:
+      "Delivered web development projects while building experience across the frontend stack.",
   },
 ];
 
-export const Experience = () => {
-  return (
-    <div className={`${classes.experience_page} page`}>
-      <div className={classes.page_container}>
-        <h2 className={classes.title}>
-          My<span> Experience </span>
+export const Experience = () => (
+  <section className={`${classes.experience_page} page`} id="experience" aria-labelledby="experience-title">
+    <div className={classes.page_container}>
+      <div className={classes.section_heading}>
+        <p className="section_eyebrow">Where I&apos;ve worked</p>
+        <h2 className="section_title" id="experience-title">
+          Experience
         </h2>
-        <div className={classes.experience_container}>
-          {experiences.map((experience, key) => {
-            return (
-              <div className={classes.experience} key={key}>
-                <div className={classes.logo}> {experience.logo}</div>
-                <Marginer size="10px" />
-                <p className={classes.company}>{experience.company}</p>
-                <Marginer size="10px" />
-                <p className={classes.role}>{experience.role}</p>
-                <p className={classes.period}>{experience.period}</p>
-                <Marginer size="10px" />
-                <p className={classes.desc}>{experience.desc}</p>
+      </div>
+      <div className={classes.experience_container}>
+        {experiences.map((experience) => (
+          <article className={classes.experience} key={experience.company}>
+            <div className={classes.experience_header}>
+              <div className={classes.logo}>
+                <img src={experience.logo} alt="" />
               </div>
-            );
-          })}
-        </div>
+              <p className={classes.period}>{experience.period}</p>
+            </div>
+            <h3 className={classes.company}>{experience.company}</h3>
+            <p className={classes.role}>{experience.role}</p>
+            <p className={classes.description}>{experience.description}</p>
+          </article>
+        ))}
       </div>
     </div>
-  );
-};
+  </section>
+);

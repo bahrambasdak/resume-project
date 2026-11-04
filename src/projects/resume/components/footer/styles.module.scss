@@ -1,145 +1,113 @@
-@import url("https://fonts.googleapis.com/css?family=Lato:400,400i,700");
-
-body {
-  font-family: Lato, sans-serif;
+.page_container {
+  padding-top: clamp(4rem, 8vw, 6rem);
+  padding-bottom: 1.5rem;
+  background: #242722;
+  color: #fff;
 }
 
-.page_container {
-  width: 100vw;
+.container {
+  max-width: var(--content-width);
+  margin: 0 auto;
+}
 
-  background-color: #e1e5ee;
-  margin: -5px 0px 0px 0px;
-  padding: 0px;
-  color: #441d41;
-  text-align: center;
-  position: absolute;
-  bottom: 0px;
-  left: 0px;
+.contact_copy {
+  max-width: 700px;
+  padding-bottom: clamp(3rem, 7vw, 5rem);
+}
 
-  .container {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    padding-top: 20px;
-    width: 100%;
-    gap: 10px;
-    height: fit-content;
-    .title {
-      font-size: 2rem;
-      font-weight: bold;
-    }
-    .name {
-      z-index: 1;
-      color: black;
-    }
+.eyebrow {
+  margin: 0 0 0.9rem;
+  color: #e2a38c;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
 
-    .link {
-      display: flex;
-      justify-content: center;
-      font-size: 2rem;
-    }
-    .link a {
-      display: flex;
-      justify-content: center;
-      padding: 0.6rem;
-      margin: 1rem;
-      color: rgb(64, 18, 68);
+.title {
+  margin: 0;
+  font-size: clamp(2.4rem, 6vw, 4.5rem);
+  font-weight: 600;
+  letter-spacing: -0.065em;
+  line-height: 1.05;
+}
 
-      cursor: pointer;
-      border-radius: 50%;
-      transition: all 0.2s ease-out;
-      z-index: 2;
-    }
+.desc {
+  max-width: 520px;
+  margin: 1.25rem 0 0;
+  color: #c3c6bd;
+  font-size: 1rem;
+  line-height: 1.7;
+}
 
-    .link a:hover {
-      transform: translateY(-0.3rem);
-    }
+.email {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin-top: 1.7rem;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 650;
+}
+
+.email span {
+  color: #e2a38c;
+}
+
+.footer_bottom {
+  display: flex;
+  min-height: 4.5rem;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+  color: #c3c6bd;
+  font-size: 0.8rem;
+}
+
+.footer_bottom p {
+  margin: 0;
+}
+
+.link {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.link a {
+  display: grid;
+  width: 2.2rem;
+  height: 2.2rem;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  color: #fff;
+  transition:
+    border-color 160ms ease,
+    color 160ms ease;
+}
+
+.link a:hover,
+.back_to_top:hover {
+  border-color: #e2a38c;
+  color: #e2a38c;
+}
+
+.back_to_top {
+  transition: color 160ms ease;
+}
+
+@media (max-width: 560px) {
+  .footer_bottom {
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding-top: 1rem;
+    padding-bottom: 0.5rem;
   }
 
-  .footerBG {
-    width: 100vw;
-    position: absolute;
-    bottom: 0px;
-    left: 0px;
-    object-fit: cover;
-    .arrow {
-      stroke-width: 0.3px;
-      stroke: yellow;
-    }
-    .topball {
-      animation: ball 1.5s ease-in-out;
-      animation-iteration-count: infinite;
-      animation-direction: alternate;
-      animation-delay: 0.3s;
-      cursor: pointer;
-    }
-
-    .wave {
-      animation: wave 3s linear;
-      animation-iteration-count: infinite;
-      fill: #4478e3;
-    }
-    .drop {
-      fill: transparent;
-      animation: drop 5s ease infinite normal;
-      stroke: #4478e3;
-      stroke-width: 0.5;
-      opacity: 0.6;
-      transform: translateY(80%);
-    }
-    .drop1 {
-      transform-origin: 20px 3px;
-    }
-    .drop2 {
-      animation-delay: 3s;
-      animation-duration: 3s;
-      transform-origin: 25px 3px;
-    }
-    .drop3 {
-      animation-delay: -2s;
-      animation-duration: 3.4s;
-      transform-origin: 16px 3px;
-    }
-    .gooeff {
-      filter: url("#goo");
-    }
-    #wave2 {
-      animation-duration: 5s;
-      animation-direction: reverse;
-      opacity: 0.6;
-    }
-    #wave3 {
-      animation-duration: 7s;
-      opacity: 0.3;
-    }
-    @keyframes drop {
-      0% {
-        transform: translateY(80%);
-        opacity: 0.6;
-      }
-      80% {
-        transform: translateY(80%);
-        opacity: 0.6;
-      }
-      90% {
-        transform: translateY(10%);
-        opacity: 0.6;
-      }
-      100% {
-        transform: translateY(0%) scale(1.5);
-        stroke-width: 0.2;
-        opacity: 0;
-      }
-    }
-    @keyframes wave {
-      to {
-        transform: translateX(-100%);
-      }
-    }
-    @keyframes ball {
-      to {
-        transform: translateY(20%);
-      }
-    }
+  .link {
+    order: 1;
+    width: 100%;
   }
 }

@@ -1,152 +1,188 @@
-////////////////////// Projects /////////////////////////////////////////////////////
-///
-/// // Breakpoints
-$bp-xsmall: 37.5em; // 600px
-$bp-small: 48em; // 768px
-$bp-medium: 64em; // 1024px
-$bp-large: 85.375em; // 1366px
-$bp-xlarge: 120em; // 1920px
-$bp-xxlarge: 160em; // 2560px
-
-// Media Queries
-$mq-xsmall: "(max-width: #{$bp-xsmall})";
-$mq-small: "(max-width: #{$bp-small})";
-$mq-medium: "(max-width: #{$bp-medium})";
-$mq-large: "(max-width: #{$bp-large})";
-$mq-xlarge: "(max-width: #{$bp-xlarge})";
-$mq-xxlarge: "(max-width: #{$bp-xxlarge})";
-$mq-retina: "(-webkit-max-device-pixel-ratio: 2), (max-resolution: 192dpi)";
-$skills-title-color: rgb(202, 15, 235);
-$skills-title-color2: rgb(31, 30, 30);
-
 .portfolio_page {
-  width: 100%;
+  background: #fff;
 }
+
 .portfolio {
+  max-width: var(--content-width);
+  margin: 0 auto;
+}
+
+.section_heading {
+  max-width: 700px;
+  margin-bottom: 2.5rem;
+}
+
+.project_toolbar {
   display: flex;
-  flex-direction: column;
   align-items: center;
-  padding: 70px 0px;
-  width: 100%;
-}
-.portfolio > .title {
-  font-size: 3rem;
-  display: inline-block;
-  color: $skills-title-color2;
-  font-size: 3rem;
-  font-weight: 900;
-  text-shadow: 2px 2px 2px rgb(151, 151, 172);
-  border-bottom: 1px solid rgb(212, 206, 206);
-  padding-bottom: 9px;
-  margin: 0 0 3rem 0;
-  text-align: center;
-}
-
-.portfolio > .title span {
-  color: $skills-title-color;
-  border-bottom: 1px solid $skills-title-color;
-  padding-bottom: 10px;
-}
-
-.portfolio .projects {
-  width: 100%;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 20px;
-}
-
-.portfolio .projects .project {
-  display: flex;
   justify-content: space-between;
-  gap: 20px;
-  width: 100%;
+  gap: 1rem;
+  margin-bottom: 1.15rem;
+}
+
+.project_filters {
+  display: flex;
   flex-wrap: wrap;
-  padding: 20px 30px;
-  transition: all 0.5s ease-in-out;
-  overflow: hidden;
-  border-radius: 0.5rem;
-  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
-  animation: interShow 1s ease-in-out;
+  gap: 0.45rem;
 }
 
-@keyframes interShow {
-  0% {
-    transform: translateX(-100%);
-    opacity: 0;
-  }
-  100% {
-    transform: translateX(0%);
-    opacity: 1;
-  }
-}
-.portfolio .projects .project:hover {
-  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
-}
-
-.portfolio .projects .project .img_section {
-  width: 500px;
-  height: 360px;
-  flex-grow: 1;
-}
-.portfolio .projects .project .desc_section {
-  display: flex;
-  flex-direction: column;
-  flex-grow: 1;
-  width: 250px;
-  text-align: left;
-}
-.portfolio .projects .project .desc_section .title {
-  font-size: 2rem;
-}
-.portfolio .projects .project .desc_section .desc {
-}
-.portfolio .projects .project .desc_section .link_btn {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 10px;
-  font-weight: bold;
-  color: white;
-  width: 140px;
-  height: 45px;
-  background-color: rgb(224, 113, 228);
-  border-radius: 5px;
+.project_filters button {
+  min-height: 2.5rem;
+  padding: 0 0.9rem;
+  border: 1px solid var(--color-line);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--color-muted);
+  font-size: 0.82rem;
+  font-weight: 600;
   cursor: pointer;
+  transition:
+    background-color 160ms ease,
+    border-color 160ms ease,
+    color 160ms ease;
 }
 
-.portfolio .projects .project .desc_section .link_btn:hover {
-  background-color: rgb(171, 88, 179);
-  transition: all 0.3s;
-  transform: translateY(-2px);
+.project_filters button:hover {
+  border-color: #b7b9b1;
+  color: var(--color-ink);
 }
 
-@media only screen and #{$mq-large} {
-  .portfolio .projects .project {
-    width: 100%;
+.project_filters .active_filter {
+  border-color: var(--color-ink);
+  background: var(--color-ink);
+  color: #fff;
+}
+
+.project_filters .active_filter:hover {
+  border-color: var(--color-ink);
+  color: #fff;
+}
+
+.project_count {
+  flex: 0 0 auto;
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 0.82rem;
+}
+
+.projects {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.15rem;
+}
+
+.project {
+  overflow: hidden;
+  border: 1px solid var(--color-line);
+  border-radius: 0.9rem;
+  background: #fff;
+  transition:
+    border-color 180ms ease,
+    box-shadow 180ms ease,
+    transform 180ms ease;
+}
+
+.project:hover {
+  transform: translateY(-4px);
+  border-color: #d3b1a3;
+  box-shadow: 0 16px 40px rgba(36, 39, 34, 0.08);
+}
+
+.img_section {
+  position: relative;
+  overflow: hidden;
+  background: #eeeee9;
+}
+
+.img_section img {
+  width: 100%;
+  aspect-ratio: 1.65;
+  object-fit: cover;
+  transition: transform 350ms ease;
+}
+
+.project:hover .img_section img {
+  transform: scale(1.025);
+}
+
+.project_number {
+  position: absolute;
+  right: 0.8rem;
+  bottom: 0.8rem;
+  display: grid;
+  width: 2rem;
+  height: 2rem;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 50%;
+  background: rgba(36, 39, 34, 0.7);
+  color: #fff;
+  font-size: 0.68rem;
+  font-weight: 650;
+  backdrop-filter: blur(8px);
+}
+
+.desc_section {
+  display: flex;
+  min-height: 190px;
+  align-items: flex-start;
+  flex-direction: column;
+  padding: 1.35rem 1.5rem 1.5rem;
+}
+
+.project_title {
+  margin: 0.4rem 0 0;
+  font-size: 1.25rem;
+  font-weight: 650;
+  letter-spacing: -0.035em;
+}
+
+.project_category {
+  color: var(--color-accent-dark);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.desc {
+  margin: 0.6rem 0 1.2rem;
+  color: var(--color-muted);
+  font-size: 0.9rem;
+  line-height: 1.65;
+}
+
+.project_link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-top: auto;
+  color: var(--color-accent-dark);
+  font-size: 0.86rem;
+  font-weight: 650;
+}
+
+.project_link svg {
+  transition: transform 160ms ease;
+}
+
+.project_link:hover svg {
+  transform: translate(2px, -2px);
+}
+
+@media (max-width: 700px) {
+  .projects {
+    grid-template-columns: 1fr;
   }
-}
 
-@media only screen and #{$mq-medium} {
-  .portfolio .projects .project {
-    width: 80%;
-  }
-}
-
-@media only screen and #{$mq-small} {
-  .portfolio .projects .project {
-    width: 100%;
-  }
-}
-
-@media only screen and #{$mq-xsmall} {
-  .portfolio .projects {
-    width: 90%;
-  }
-  .portfolio .projects .project {
-    width: 100%;
-    .img_section {
-      height: 250px;
+  @media (max-width: 480px) {
+    .project_toolbar {
+      align-items: flex-start;
+      flex-direction: column;
     }
+  }
+
+  .desc_section {
+    min-height: 0;
   }
 }
