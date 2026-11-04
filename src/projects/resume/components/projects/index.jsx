@@ -61,7 +61,7 @@ const Projects = ({ projects }) => {
         <div className={classes.section_heading}>
           <p className="section_eyebrow">Selected work</p>
           <h2 className="section_title" id="projects-title">
-            A few things I&apos;ve helped build.
+            A few things I've helped build.
           </h2>
           <p className="section_intro">
             Explore shipped products, interactive experiments, and demos.
