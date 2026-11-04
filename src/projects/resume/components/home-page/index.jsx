@@ -65,10 +65,7 @@ const HomePage = () => (
           className={classes.myPicture}
         />
       </div>
-      <div className={classes.visual_note}>
-        <span>01</span>
-        <span>Design-minded frontend development</span>
-      </div>
+
       <span className={classes.visual_decoration} aria-hidden="true">
         BB
       </span>
