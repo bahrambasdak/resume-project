@@ -3,8 +3,8 @@
   top: 0;
   z-index: 10;
   width: 100%;
-  border-bottom: 1px solid rgba(36, 39, 34, 0.08);
-  background: rgba(248, 248, 245, 0.92);
+  border-bottom: 1px solid rgba(21, 36, 59, 0.1);
+  background: rgba(247, 243, 235, 0.94);
   backdrop-filter: blur(16px);
 }
 
@@ -13,7 +13,7 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  width: min(100% - 2.5rem, 1120px);
+  width: min(100% - 2.5rem, 1180px);
   min-height: 76px;
   margin: 0 auto;
 }
@@ -33,8 +33,8 @@
   width: 2.3rem;
   height: 2.3rem;
   place-items: center;
-  border-radius: 0.65rem;
-  background: #242722;
+  border-radius: 0.35rem 0.8rem 0.35rem 0.8rem;
+  background: var(--color-accent);
   color: #fff;
   font-size: 0.75rem;
   letter-spacing: 0.04em;
@@ -60,18 +60,18 @@
   display: inline-flex;
   min-height: 2.5rem;
   align-items: center;
-  color: #5d625b;
+  color: #576579;
   font-size: 0.88rem;
   font-weight: 550;
   transition: color 160ms ease;
 }
 
 .menu a:hover {
-  color: var(--color-accent);
+  color: var(--color-accent-dark);
 }
 
 .menu .active_link {
-  color: var(--color-accent-dark);
+  color: var(--color-ink);
 }
 
 .menu .active_link::after {
@@ -111,8 +111,10 @@
   align-items: center;
   justify-content: center;
   padding: 0 1.1rem;
-  border: 1px solid #d5d7cf;
+  border: 1px solid var(--color-ink);
   border-radius: 999px;
+  background: var(--color-ink);
+  color: #fff;
   font-size: 0.85rem;
   font-weight: 650;
   transition:
@@ -122,9 +124,17 @@
 }
 
 .contact_link:hover {
-  border-color: var(--color-ink);
-  background: var(--color-ink);
-  color: #fff;
+  transform: translateY(-2px);
+  border-color: var(--color-accent);
+  background: var(--color-accent);
+  color: var(--color-night);
+}
+
+.contact_link {
+  transition:
+    transform 180ms ease,
+    background-color 180ms ease,
+    border-color 180ms ease;
 }
 
 .menu_toggle {
@@ -133,8 +143,8 @@
   height: 2.75rem;
   align-items: center;
   justify-content: center;
-  border: 1px solid var(--color-line);
-  border-radius: 0.7rem;
+  border: 1px solid rgba(21, 36, 59, 0.16);
+  border-radius: 0.6rem;
   background: var(--color-surface);
   color: var(--color-ink);
   font-size: 1.35rem;

@@ -1,7 +1,9 @@
 .page_container {
-  padding-top: clamp(3rem, 5vw, 4rem);
+  padding-top: clamp(4rem, 7vw, 6rem);
   padding-bottom: 1rem;
-  background: #242722;
+  background:
+    radial-gradient(circle at 100% 0, rgba(243, 107, 63, 0.16), transparent 26rem),
+    var(--color-night);
   color: #fff;
 }
 
@@ -12,12 +14,12 @@
 
 .contact_copy {
   max-width: 700px;
-  padding-bottom: clamp(2rem, 4vw, 3rem);
+  padding-bottom: clamp(2.5rem, 5vw, 4rem);
 }
 
 .eyebrow {
   margin: 0 0 0.9rem;
-  color: #e2a38c;
+  color: #ff9a76;
   font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.15em;
@@ -26,8 +28,9 @@
 
 .title {
   margin: 0;
-  font-size: clamp(2.4rem, 6vw, 4.5rem);
-  font-weight: 600;
+  max-width: 800px;
+  font-size: clamp(2.8rem, 7vw, 5.2rem);
+  font-weight: 700;
   letter-spacing: -0.065em;
   line-height: 1.05;
 }
@@ -35,7 +38,7 @@
 .desc {
   max-width: 520px;
   margin: 1.25rem 0 0;
-  color: #c3c6bd;
+  color: #bdc7d4;
   font-size: 1rem;
   line-height: 1.7;
 }
@@ -46,12 +49,12 @@
   gap: 0.55rem;
   margin-top: 1.7rem;
   color: #fff;
-  font-size: 1rem;
+  font-size: clamp(1rem, 2vw, 1.2rem);
   font-weight: 650;
 }
 
 .email span {
-  color: #e2a38c;
+  color: #ff9a76;
 }
 
 .footer_bottom {
@@ -61,7 +64,7 @@
   justify-content: space-between;
   gap: 1rem;
   border-top: 1px solid rgba(255, 255, 255, 0.16);
-  color: #c3c6bd;
+  color: #bdc7d4;
   font-size: 0.8rem;
 }
 
@@ -80,7 +83,7 @@
   width: 2.2rem;
   height: 2.2rem;
   place-items: center;
-  border: 1px solid rgba(255, 255, 255, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.28);
   border-radius: 50%;
   color: #fff;
   transition:
@@ -90,8 +93,8 @@
 
 .link a:hover,
 .back_to_top:hover {
-  border-color: #e2a38c;
-  color: #e2a38c;
+  border-color: #ff9a76;
+  color: #ff9a76;
 }
 
 .back_to_top {

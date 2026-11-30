@@ -1,3 +1,4 @@
+import { useEffect } from "react";
 import { AiFillApi, AiFillHtml5 } from "react-icons/ai";
 import { FaGitAlt } from "react-icons/fa";
 import { GrReactjs } from "react-icons/gr";
@@ -90,22 +91,55 @@ const projects = [
   },
 ];
 
-const Main = () => (
-  <div className="App">
-    <a className="skip_link" href="#main-content">
-      Skip to content
-    </a>
-    <MainMenu />
-    <main className="Container" id="main-content">
-      <HomePage />
-      <AboutMe />
-      <Experience />
-      <Projects projects={projects} />
-      <MySkills skills={skills} />
-      <Certificates />
-      <Footer />
-    </main>
-  </div>
-);
+const Main = () => {
+  useEffect(() => {
+    const sections = document.querySelectorAll("#main-content > .page");
+
+    if (!("IntersectionObserver" in window)) {
+      sections.forEach((section) => section.classList.add("scroll-revealed"));
+      return undefined;
+    }
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("scroll-revealed");
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      {
+        rootMargin: "0px 0px -8% 0px",
+        threshold: 0.12,
+      }
+    );
+
+    sections.forEach((section) => {
+      section.classList.add("scroll-reveal");
+      observer.observe(section);
+    });
+
+    return () => observer.disconnect();
+  }, []);
+
+  return (
+    <div className="App">
+      <a className="skip_link" href="#main-content">
+        Skip to content
+      </a>
+      <MainMenu />
+      <main className="Container" id="main-content">
+        <HomePage />
+        <AboutMe />
+        <Experience />
+        <Projects projects={projects} />
+        <MySkills skills={skills} />
+        <Certificates />
+        <Footer />
+      </main>
+    </div>
+  );
+};
 
 export default Main;

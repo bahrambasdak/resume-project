@@ -1,5 +1,15 @@
 .experience_page {
-  background: #f0f0eb;
+  background:
+    radial-gradient(circle at 95% 10%, rgba(243, 107, 63, 0.12), transparent 25rem),
+    var(--color-night);
+}
+
+.experience_page :global(.section_title) {
+  color: #fffdf8;
+}
+
+.experience_page :global(.section_eyebrow) {
+  color: #ff9a76;
 }
 
 .page_container {
@@ -14,15 +24,15 @@
 .experience_container {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0.9rem;
+  gap: 1rem;
 }
 
 .experience {
-  min-height: 230px;
-  padding: clamp(1.25rem, 2.5vw, 1.75rem);
-  border: 1px solid var(--color-line);
-  border-radius: 0.9rem;
-  background: #fff;
+  min-height: 245px;
+  padding: clamp(1.4rem, 3vw, 2rem);
+  border: 1px solid rgba(255, 253, 248, 0.14);
+  border-radius: 0.4rem 1.1rem 0.4rem 1.1rem;
+  background: rgba(255, 255, 255, 0.045);
   transition:
     transform 180ms ease,
     border-color 180ms ease,
@@ -30,9 +40,14 @@
 }
 
 .experience:hover {
-  transform: translateY(-3px);
-  border-color: #d3b1a3;
-  box-shadow: 0 14px 32px rgba(36, 39, 34, 0.07);
+  transform: translateY(-4px);
+  border-color: rgba(243, 107, 63, 0.7);
+  box-shadow: 0 18px 42px rgba(4, 12, 24, 0.22);
+}
+
+.experience:last-child {
+  grid-column: 1 / -1;
+  min-height: 0;
 }
 
 .experience_header {
@@ -50,7 +65,7 @@
   flex: 0 0 auto;
   place-items: center;
   overflow: hidden;
-  border: 1px solid var(--color-line);
+  border: 1px solid rgba(21, 36, 59, 0.1);
   border-radius: 0.75rem;
   background: #fff;
 }
@@ -63,28 +78,29 @@
 
 .period {
   margin: 0;
-  color: var(--color-muted);
+  color: #b7c2d0;
   font-size: 0.78rem;
   text-align: right;
 }
 
 .company {
   margin: 0;
-  font-size: 1.35rem;
-  font-weight: 650;
+  color: #fffdf8;
+  font-size: 1.45rem;
+  font-weight: 700;
   letter-spacing: -0.035em;
 }
 
 .role {
   margin: 0.35rem 0 0;
-  color: var(--color-accent);
+  color: #ff9a76;
   font-size: 0.9rem;
   font-weight: 600;
 }
 
 .description {
   margin: 0.8rem 0 0;
-  color: var(--color-muted);
+  color: #c1ccda;
   font-size: 0.9rem;
   line-height: 1.7;
 }
@@ -92,5 +108,9 @@
 @media (max-width: 700px) {
   .experience_container {
     grid-template-columns: 1fr;
+  }
+
+  .experience:last-child {
+    grid-column: auto;
   }
 }
