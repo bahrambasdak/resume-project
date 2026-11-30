@@ -2,7 +2,14 @@ import { AiFillApi, AiFillHtml5 } from "react-icons/ai";
 import { FaGitAlt } from "react-icons/fa";
 import { GrReactjs } from "react-icons/gr";
 import { IoLogoCss3, IoLogoJavascript, IoLogoSass } from "react-icons/io";
-import { SiRedux } from "react-icons/si";
+import {
+  SiCypress,
+  SiJest,
+  SiNodedotjs,
+  SiRedux,
+  SiTailwindcss,
+  SiTypescript,
+} from "react-icons/si";
 import { TbBrandNextjs } from "react-icons/tb";
 import AboutMe from "./components/aboutMe";
 import MainMenu from "./components/MainMenu";
@@ -29,6 +36,15 @@ const skills = [
   { name: "Sass", logo: <IoLogoSass />, color: "#b55183" },
   { name: "REST APIs", logo: <AiFillApi />, color: "#54815a" },
   { name: "Redux", logo: <SiRedux />, color: "#7852aa" },
+  { name: "Tailwind CSS", logo: <SiTailwindcss />, color: "#38bdf8" },
+  { name: "TanStack Query", logo: "TQ", color: "#ef4444" },
+  { name: "Zod", logo: "Z", color: "#3068b7" },
+  { name: "Zustand", logo: "Z", color: "#3d3d3d" },
+  { name: "TypeScript", logo: <SiTypescript />, color: "#3178c6" },
+  { name: "shadcn/ui", logo: "UI", color: "#18181b" },
+  { name: "Node.js", logo: <SiNodedotjs />, color: "#539e43" },
+  { name: "Cypress", logo: <SiCypress />, color: "#5c5c5c" },
+  { name: "Jest", logo: <SiJest />, color: "#99425b" },
 ];
 
 const projects = [

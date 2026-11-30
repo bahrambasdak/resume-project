@@ -19,6 +19,16 @@ const experiences = [
     description:
       "Delivered web development projects while building experience across the frontend stack.",
   },
+    {
+    company: "Hoobernix",
+    logo: webDevLogo,
+    role: "Frontend Developer",
+    period: "May 2025 – June 2025",
+    description:
+      "At Hoobernix, I developed high-performance Next.js features using advanced rendering and image optimization strategies, reducing average page load time by 500 ms for a critical billing platform. I also built reusable, scalable data tables with pagination and filtering to minimize manual work, while working independently and collaborating closely with backend developers to deliver reliable features.",
+
+
+  },
 ];
 
 export const Experience = () => (

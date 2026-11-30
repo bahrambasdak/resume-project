@@ -1,8 +1,9 @@
 {
   "files": {
-    "main.css": "/static/css/main.7c221aa6.css",
-    "main.js": "/static/js/main.e4e0cd91.js",
+    "main.css": "/static/css/main.63a139d8.css",
+    "main.js": "/static/js/main.1244bb17.js",
     "static/js/496.fd553932.chunk.js": "/static/js/496.fd553932.chunk.js",
+    "static/media/homePage.jpg": "/static/media/homePage.9603dc574d18cb5cefce.jpg",
     "static/media/queraReact.JPG": "/static/media/queraReact.5e79841368914cb025bf.JPG",
     "static/media/work6.JPG": "/static/media/work6.b93f418ce55c3cfe4e2d.JPG",
     "static/media/header-day.jpg": "/static/media/header-day.1565fc4e05bc12a8da4d.jpg",
@@ -10,7 +11,6 @@
     "static/media/header-afternoon.jpg": "/static/media/header-afternoon.4ab6b0e9c3f104c6b6da.jpg",
     "static/media/work5.JPG": "/static/media/work5.7d6837480383fb2dc97e.JPG",
     "static/media/webCertificate.JPG": "/static/media/webCertificate.f94bc97ba3ceb61d0840.JPG",
-    "static/media/homePage.jpg": "/static/media/homePage.f862afe9ad6170e6df50.jpg",
     "static/media/work7.JPG": "/static/media/work7.21b9eaea9c31093a0a37.JPG",
     "static/media/header-night.jpg": "/static/media/header-night.374c675d154d3f5c5a8f.jpg",
     "static/media/Bahram-Basdak-CV.pdf": "/static/media/Bahram-Basdak-CV.ad87fa42f2440282858b.pdf",
@@ -21,12 +21,12 @@
     "static/media/defaultprofile.jpg": "/static/media/defaultprofile.5a1c79884c66c57d9ddf.jpg",
     "static/media/teamYabLogo.svg": "/static/media/teamYabLogo.6f9981708d2a7a7806376d3fb3e8eecf.svg",
     "index.html": "/index.html",
-    "main.7c221aa6.css.map": "/static/css/main.7c221aa6.css.map",
-    "main.e4e0cd91.js.map": "/static/js/main.e4e0cd91.js.map",
+    "main.63a139d8.css.map": "/static/css/main.63a139d8.css.map",
+    "main.1244bb17.js.map": "/static/js/main.1244bb17.js.map",
     "496.fd553932.chunk.js.map": "/static/js/496.fd553932.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.7c221aa6.css",
-    "static/js/main.e4e0cd91.js"
+    "static/css/main.63a139d8.css",
+    "static/js/main.1244bb17.js"
   ]
 }
