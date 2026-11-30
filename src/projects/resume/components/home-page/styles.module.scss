@@ -1,27 +1,28 @@
 .Home_header {
   position: relative;
   display: grid;
-  min-height: min(760px, calc(100svh - 76px));
+  min-height: min(680px, calc(100svh - 76px));
   grid-template-columns: minmax(0, 1.15fr) minmax(280px, 0.85fr);
   align-items: center;
   gap: clamp(3rem, 8vw, 7rem);
   overflow: hidden;
-  padding-top: clamp(3rem, 5vw, 4.5rem);
-  padding-bottom: clamp(3rem, 5vw, 4.5rem);
+  padding-top: clamp(2.5rem, 4vw, 3.75rem);
+  padding-bottom: clamp(2.5rem, 4vw, 3.75rem);
   background:
     radial-gradient(ellipse at 87% 45%, rgba(196, 102, 69, 0.1), transparent 34%),
     var(--color-paper);
 }
 
 :global(.page).Home_header {
-  padding-top: clamp(3rem, 5vw, 4.5rem);
-  padding-bottom: clamp(3rem, 5vw, 4.5rem);
+  padding-top: clamp(2.5rem, 4vw, 3.75rem);
+  padding-bottom: clamp(2.5rem, 4vw, 3.75rem);
 }
 
 .hero_copy {
   position: relative;
   z-index: 1;
   max-width: 650px;
+  animation: rise-in 650ms both cubic-bezier(0.2, 0.7, 0.2, 1);
 }
 
 .hero_copy h1 {
@@ -162,6 +163,7 @@
   position: relative;
   width: min(100%, 400px);
   justify-self: end;
+  animation: rise-in 750ms 120ms both cubic-bezier(0.2, 0.7, 0.2, 1);
 }
 
 .photo_frame {
@@ -216,12 +218,24 @@
   user-select: none;
 }
 
+@keyframes rise-in {
+  from {
+    transform: translateY(18px);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
 @media (max-width: 760px) {
   .Home_header {
     min-height: auto;
     grid-template-columns: 1fr;
     gap: 2rem;
-    padding-top: 3rem;
+    padding-top: 2.5rem;
   }
 
   .hero_visual {
