@@ -1,5 +1,7 @@
 import teamYabLogo from "./icon/teamYabLogo.svg";
 import webDevLogo from "./icon/web-dev.png";
+import hoobernix from "./icon/logo-green.webp"
+
 import classes from "./styles.module.scss";
 
 const experiences = [
@@ -21,7 +23,7 @@ const experiences = [
   },
     {
     company: "Hoobernix",
-    logo: webDevLogo,
+    logo: hoobernix,
     role: "Frontend Developer",
     period: "May 2025 – June 2025",
     description:
