@@ -1,26 +1,25 @@
 {
   "files": {
-    "main.css": "/static/css/main.944d9f5c.css",
-    "main.js": "/static/js/main.c72570e3.js",
+    "main.css": "/static/css/main.1ca60f0c.css",
+    "main.js": "/static/js/main.f7810ac2.js",
     "static/js/496.2ae41673.chunk.js": "/static/js/496.2ae41673.chunk.js",
-    "static/media/queraReact.JPG": "/static/media/queraReact.5e79841368914cb025bf.JPG",
-    "static/media/homePage.png": "/static/media/homePage.d9a58359950e021a8748.png",
-    "static/media/work6.JPG": "/static/media/work6.b93f418ce55c3cfe4e2d.JPG",
-    "static/media/jsCertificate.JPG": "/static/media/jsCertificate.819d094885a9b7556992.JPG",
-    "static/media/work5.JPG": "/static/media/work5.7d6837480383fb2dc97e.JPG",
-    "static/media/webCertificate.JPG": "/static/media/webCertificate.f94bc97ba3ceb61d0840.JPG",
-    "static/media/work7.JPG": "/static/media/work7.21b9eaea9c31093a0a37.JPG",
     "static/media/Bahram-Basdak-Resume.pdf": "/static/media/Bahram-Basdak-Resume.bcd5549a4a9a794070f7.pdf",
+    "static/media/queraReact.webp": "/static/media/queraReact.67dd1a2fffe92b1f2f79.webp",
+    "static/media/jsCertificate.webp": "/static/media/jsCertificate.3e48f031ada6a11f673e.webp",
+    "static/media/webCertificate.webp": "/static/media/webCertificate.1fde09eea163854bc83e.webp",
+    "static/media/work5.webp": "/static/media/work5.5816a46f780ef6c0f60f.webp",
     "static/media/web-dev.png": "/static/media/web-dev.ad02d63870968fd4d1e7.png",
+    "static/media/work6.webp": "/static/media/work6.77b422085b198b3c3123.webp",
+    "static/media/work7.webp": "/static/media/work7.8dc7a91956ec21823c9b.webp",
     "static/media/teamYabLogo.png": "/static/media/teamYabLogo.59cedea4d6396684dd47.png",
     "static/media/logo-green.webp": "/static/media/logo-green.ce20a1301e4b014c6bd1.webp",
     "index.html": "/index.html",
-    "main.944d9f5c.css.map": "/static/css/main.944d9f5c.css.map",
-    "main.c72570e3.js.map": "/static/js/main.c72570e3.js.map",
+    "main.1ca60f0c.css.map": "/static/css/main.1ca60f0c.css.map",
+    "main.f7810ac2.js.map": "/static/js/main.f7810ac2.js.map",
     "496.2ae41673.chunk.js.map": "/static/js/496.2ae41673.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.944d9f5c.css",
-    "static/js/main.c72570e3.js"
+    "static/css/main.1ca60f0c.css",
+    "static/js/main.f7810ac2.js"
   ]
 }

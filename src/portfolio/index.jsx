@@ -20,9 +20,9 @@ import Footer from "./components/footer";
 import HomePage from "./components/home-page";
 import MySkills from "./components/mySkills/MySkills";
 import Projects from "./components/projects";
-import work5 from "./img/work5.JPG";
-import work6 from "./img/work6.JPG";
-import work7 from "./img/work7.JPG";
+import work5 from "./img/work5.webp";
+import work6 from "./img/work6.webp";
+import work7 from "./img/work7.webp";
 import "./mainStyles.scss";
 
 const skills = [
@@ -50,6 +50,8 @@ const projects = [
   {
     title: "Mahkamyar",
     img: work7,
+    imageWidth: 485,
+    imageHeight: 910,
     category: "product",
     space: "external",
     path: "https://mahkamyar.com/",
@@ -58,6 +60,8 @@ const projects = [
   {
     title: "TeamYab",
     img: work6,
+    imageWidth: 426,
+    imageHeight: 413,
     category: "product",
     space: "external",
     path: "https://www.teamyab.com/",
@@ -66,6 +70,8 @@ const projects = [
   {
     title: "Huralya",
     img: work5,
+    imageWidth: 900,
+    imageHeight: 534,
     category: "experiment",
     space: "external",
     path: "https://huralya-web3.netlify.app/",

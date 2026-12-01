@@ -1,7 +1,6 @@
 import { AiFillFilePdf, AiFillLinkedin } from "react-icons/ai";
 import { BsGithub } from "react-icons/bs";
 import resume from "../../img/Bahram-Basdak-Resume.pdf";
-import homePage from "../../img/homePage.png";
 import classes from "./styles.module.scss";
 
 const HomePage = () => (
@@ -60,9 +59,11 @@ const HomePage = () => (
     <div className={classes.hero_visual}>
       <div className={classes.photo_frame}>
         <img
-          src={homePage}
+          src="/portrait.webp"
           alt="Portrait of Bahram Basdak"
           className={classes.myPicture}
+          fetchPriority="high"
+          decoding="async"
         />
       </div>
 

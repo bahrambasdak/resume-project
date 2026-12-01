@@ -102,6 +102,9 @@ const Projects = ({ projects }) => {
                   src={project.img}
                   alt={`${project.title} project preview`}
                   loading="lazy"
+                  decoding="async"
+                  width={project.imageWidth}
+                  height={project.imageHeight}
                 />
                 <span className={classes.project_number}>
                   {String(index + 1).padStart(2, "0")}

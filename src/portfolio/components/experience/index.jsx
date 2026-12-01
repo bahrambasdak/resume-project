@@ -47,7 +47,7 @@ export const Experience = () => (
           <article className={classes.experience} key={experience.company}>
             <div className={classes.experience_header}>
               <div className={classes.logo}>
-                <img src={experience.logo} alt="" />
+                <img src={experience.logo} alt="" loading="lazy" decoding="async" />
               </div>
               <p className={classes.period}>{experience.period}</p>
             </div>
