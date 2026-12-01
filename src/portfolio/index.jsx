@@ -20,8 +20,6 @@ import Footer from "./components/footer";
 import HomePage from "./components/home-page";
 import MySkills from "./components/mySkills/MySkills";
 import Projects from "./components/projects";
-import work2 from "./img/work2.JPG";
-import work4 from "./img/work4.JPG";
 import work5 from "./img/work5.JPG";
 import work6 from "./img/work6.JPG";
 import work7 from "./img/work7.JPG";
