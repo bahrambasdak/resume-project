@@ -1,6 +1,6 @@
 import { AiFillFilePdf, AiFillLinkedin } from "react-icons/ai";
 import { BsGithub } from "react-icons/bs";
-import resume from "../../Bahram-Basdak-CV.pdf";
+import resume from "../../img/Bahram-Basdak-Resume.pdf";
 import homePage from "../../img/homePage.png";
 import classes from "./styles.module.scss";
 

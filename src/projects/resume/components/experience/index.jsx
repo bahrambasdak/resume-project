@@ -1,4 +1,4 @@
-import teamYabLogo from "./icon/teamYabLogo.svg";
+import teamYabLogo from "./icon/teamYabLogo.png";
 import webDevLogo from "./icon/web-dev.png";
 import hoobernix from "./icon/logo-green.webp"
 
@@ -9,9 +9,9 @@ const experiences = [
     company: "TeamYab",
     logo: teamYabLogo,
     role: "Frontend Developer",
-    period: "October 2022 – Present",
+    period: "May 2022 – September 2026",
     description:
-      "Collaborating with the frontend team to build and maintain the company’s web products.",
+      "Developed and maintained a recruitment platform, building candidate and employer workflows, reusable components, dynamic forms, and role-based authentication. Integrated REST APIs and optimized application performance using Next.js rendering strategies, lazy loading, and code splitting, reducing initial load time by 40%.",
   },
   {
     company: "Freelance",
@@ -25,9 +25,9 @@ const experiences = [
     company: "Hoobernix",
     logo: hoobernix,
     role: "Frontend Developer",
-    period: "May 2025 – June 2025",
+    period: "March  2025 – June 2025",
     description:
-      "At Hoobernix, I developed high-performance Next.js features using advanced rendering and image optimization strategies, reducing average page load time by 500 ms for a critical billing platform. I also built reusable, scalable data tables with pagination and filtering to minimize manual work, while working independently and collaborating closely with backend developers to deliver reliable features.",
+      "Developed frontend features for a telecom billing platform, building reusable data tables, responsive interfaces, and API integrations",
 
 
   },
