@@ -73,22 +73,6 @@ const projects = [
     path: "https://huralya-web3.netlify.app/",
     desc: "A Web3 frontend with wallet connections for Trust Wallet and MetaMask.",
   },
-  {
-    title: "Product Manager",
-    img: work2,
-    category: "demo",
-    space: "internal",
-    path: "/product-manager",
-    desc: "A store management panel for viewing, adding, editing, and removing products.",
-  },
-  {
-    title: "Face Landmark",
-    img: work4,
-    category: "experiment",
-    space: "external",
-    path: "https://face-landmark.netlify.app/",
-    desc: "An interactive demo that detects facial landmarks and draws points on a face.",
-  },
 ];
 
 const Main = () => {
